@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jamal Mansuri</title>
+  <meta name="description" content="Jamal Mansuri — engineer at the intersection of life sciences and software. Building data pipelines, parsers, and AI infrastructure for regulated lab environments." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%E2%9A%A1</text></svg>" />
+  <style>
+    :root {
+      --bg: #0b0b0c;
+      --bg-elev: #131316;
+      --border: #22222a;
+      --text: #e6e6e8;
+      --muted: #8b8b94;
+      --accent: #f59e0b;
+      --accent-dim: #b97509;
+      --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--bg);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 80px 24px 120px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid var(--accent-dim);
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    a:hover {
+      color: #fbbf24;
+      border-bottom-color: #fbbf24;
+    }
+
+    header {
+      margin-bottom: 64px;
+    }
+
+    h1 {
+      font-family: var(--mono);
+      font-size: 28px;
+      font-weight: 600;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+    }
+
+    .tagline {
+      font-size: 18px;
+      color: var(--muted);
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    section {
+      margin-bottom: 56px;
+    }
+
+    h2 {
+      font-family: var(--mono);
+      font-size: 13px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--muted);
+      margin: 0 0 24px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3 {
+      font-size: 17px;
+      font-weight: 600;
+      margin: 0 0 4px;
+      color: var(--text);
+    }
+
+    h3 a {
+      color: var(--text);
+      border-bottom: none;
+    }
+
+    h3 a:hover {
+      color: var(--accent);
+    }
+
+    p { margin: 0 0 12px; }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    li { margin-bottom: 8px; }
+
+    #now ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    #now li {
+      position: relative;
+      padding-left: 20px;
+    }
+
+    #now li::before {
+      content: "→";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-family: var(--mono);
+    }
+
+    .project {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .project:last-child { border-bottom: none; }
+
+    .meta {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--muted);
+      margin: 0 0 12px;
+      letter-spacing: 0.02em;
+    }
+
+    .meta a {
+      color: var(--muted);
+      border-bottom: 1px dotted var(--border);
+    }
+
+    .meta a:hover {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    .tags {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--muted);
+      margin: 12px 0 0;
+    }
+
+    .post {
+      padding: 16px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .post:last-child { border-bottom: none; }
+
+    .links {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      font-family: var(--mono);
+      font-size: 14px;
+    }
+
+    .links li { margin: 0; }
+
+    footer {
+      margin-top: 80px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 600px) {
+      main { padding: 56px 20px 80px; }
+      h1 { font-size: 24px; }
+      .tagline { font-size: 16px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { transition: none !important; }
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Jamal Mansuri</h1>
+      <p class="tagline">Engineer at the intersection of life sciences and software.</p>
+    </header>
+
+    <section id="now">
+      <h2>Currently</h2>
+      <ul>
+        <li>Scientific Business Analyst (Product Owner) at <strong>Amgen</strong>. Specialize in building data pipelines between scientific platforms (Genedata Expressionist, Cytiva UNICORN, Cellario) and ELN / LIMS / SDMS (Benchling).</li>
+        <li>Heavy LLM orchestration in my day-to-day — compounding output across project management, user support, and shipping features faster.</li>
+        <li>MS in Analytics (Computational Data Analytics) at <strong>Georgia Tech</strong>.</li>
+      </ul>
+    </section>
+
+    <section id="work">
+      <h2>Selected Work</h2>
+
+      <article class="project">
+        <h3>CampsiteRecon</h3>
+        <p class="meta"><a href="https://github.com/JamalMansuri/campsiterecon">github.com/JamalMansuri/campsiterecon</a></p>
+        <p>Python CLI and OpenClaw skill that monitors Recreation.gov campsite and wilderness-permit availability, pairs it with Open-Meteo weather, and pipes results to Telegram. Three modes — weekend recon, free-text search, and a cron watch that notifies only on actual openings. Modular architecture with per-module wiki docs aimed at LLM agents reading the codebase.</p>
+        <p class="tags">python · cron · recreation.gov + ridb apis · open-meteo · telegram</p>
+      </article>
+
+      <article class="project">
+        <h3>OpenClaw — Self-hosted LLM agent host</h3>
+        <p class="meta">Personal infrastructure</p>
+        <p>Repurposed a 32GB / dedicated-GPU machine into a headless agent host. Skills are markdown briefings the agent loads into context; cron drives the loop; Telegram is the interface. Showcase use case: it runs CampsiteRecon on a daily watch and pings me only when a Point Reyes / Big Sur / Sequoia site actually opens up — silent otherwise.</p>
+        <p class="tags">wsl2 · cron · telegram · 1password · openclaw skills</p>
+      </article>
+    </section>
+
+    <section id="writing">
+      <h2>Writing</h2>
+      <article class="post">
+        <h3><a href="https://gist.github.com/JamalMansuri/8827f9b7a8edf6bd59ccef95a1396273">Your LLM workflow is useless (until you write the skill)</a></h3>
+        <p>On why generic LLM output stays generic until you hand the model a one-page skill briefing — and how to write one. Patterns I use across CampsiteRecon, the OpenClaw infra, and day-job pipeline work.</p>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul class="links">
+        <li><a href="https://github.com/JamalMansuri">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/jamalmansuri100/">LinkedIn</a></li>
+        <li><a href="mailto:jamal.s.mansuri@gmail.com">Email</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      Built with HTML, CSS, and intent. No JavaScript.
+    </footer>
+  </main>
+</body>
+</html>
